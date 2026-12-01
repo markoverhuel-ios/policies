@@ -1,0 +1,70 @@
+{
+  "slug": "ham-dashboard",
+  "card_width": 900,
+  "placeholder": false,
+  "preframed_input": false,
+  "asis_input": true,
+  "font": "segoeuib.ttf",
+  "files": [
+    {
+      "png": "shot-01.png",
+      "png_bytes": 115014,
+      "png_colors": 256,
+      "width": 600,
+      "height": 1304,
+      "caption": "",
+      "source": "1_dashboard.png",
+      "webp": "shot-01.webp",
+      "webp_bytes": 65474,
+      "webp_quality": 86
+    },
+    {
+      "png": "shot-02.png",
+      "png_bytes": 99489,
+      "png_colors": 256,
+      "width": 600,
+      "height": 1304,
+      "caption": "",
+      "source": "2_license.png",
+      "webp": "shot-02.webp",
+      "webp_bytes": 49024,
+      "webp_quality": 86
+    },
+    {
+      "png": "shot-03.png",
+      "png_bytes": 102775,
+      "png_colors": 256,
+      "width": 600,
+      "height": 1304,
+      "caption": "",
+      "source": "3_rankings.png",
+      "webp": "shot-03.webp",
+      "webp_bytes": 48794,
+      "webp_quality": 86
+    },
+    {
+      "png": "shot-04.png",
+      "png_bytes": 89495,
+      "png_colors": 256,
+      "width": 600,
+      "height": 1304,
+      "caption": "",
+      "source": "4_vanity.png",
+      "webp": "shot-04.webp",
+      "webp_bytes": 44898,
+      "webp_quality": 86
+    },
+    {
+      "png": "shot-05.png",
+      "png_bytes": 105604,
+      "png_colors": 256,
+      "width": 600,
+      "height": 1304,
+      "caption": "",
+      "source": "5_trial.png",
+      "webp": "shot-05.webp",
+      "webp_bytes": 58210,
+      "webp_quality": 86
+    }
+  ]
+}
