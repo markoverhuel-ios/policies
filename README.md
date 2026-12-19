@@ -1,27 +1,22 @@
 # Fresh Coast RF, LLC: app pages
 
-Overview, privacy policy and support pages for every Fresh Coast RF iOS app, in one branded site.
+Overview, privacy policy and support pages for every Fresh Coast RF app (iOS and Android), in one branded site.
 **This repo is public. It holds only these HTML pages: no app code, no drafts of unreleased apps, no secrets.**
 
-- Future home: <https://apps.freshcoastrf.com/> (Cloudflare Pages, deploys from `main` on every push)
+- Live at <https://apps.freshcoastrf.com/> (Cloudflare Pages, deploys from `main` on every push)
 - Still served by GitHub Pages too: <https://markoverhuel-ios.github.io/policies/>
 - Contact on every page: `support@freshcoastrf.com`
 
-## Status: future state, not live for the apps yet
+## Status (checked 2026-12-17)
 
-The apps and App Store Connect still point at their old pages, which stay as they are until the brand update ships:
+Live. Every app's code links its Privacy and Support pages here (`https://apps.freshcoastrf.com/<slug>/privacy` and
+`/support`). Listed on the home page: Spectrum Scout, FRN Dashboard, Fresh Coast Dashboard (Android name), HAMTrainer,
+GROL Trainer, Tower Roster. Unlisted (noindex) until release: Shack Tools, IM Check, Interop Guide, Path Check, Morse
+Trainer. HAMDashboard was taken off the list and sitemap (being dropped); its pages are still here.
 
-| App | Slug here | Old pages (still live, registered with Apple) |
-|---|---|---|
-| FRN Dashboard (App Store: ULS Dashboard) | `frn-dashboard` | ULS-Dashboard repo |
-| GROL Trainer | `grol-trainer` | grol-trainer repo |
-| HAMTrainer | `ham-trainer` | HAMTrainer repo (`docs/`) |
-| Spectrum Scout | `spectrum-scout` | spectrum-scout repo |
-| Tower Roster | `tower-roster` | this repo: `github.io/policies/tower-roster/` |
-
-At the brand update: change the Privacy Policy URL (any time) and the Support URL (with the next version) in App Store Connect to
-`https://apps.freshcoastrf.com/<slug>/privacy` and `https://apps.freshcoastrf.com/<slug>/support`, update the in-app links,
-then point the old pages at the new ones. Until then, don't redirect anything.
+Older app versions and App Store Connect may still point at the first apps' old GitHub Pages repos (ULS-Dashboard,
+grol-trainer, HAMTrainer, spectrum-scout). Not done yet: check the Privacy and Support URLs in App Store Connect for each
+live app, change any old ones to the URLs here, then point the old pages at the new ones.
 
 ## Add a new app
 

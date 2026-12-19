@@ -7,3 +7,5 @@ README.md
 *.sh
 template
 seo.py
+tools
+*.py
