@@ -1,0 +1,82 @@
+{
+  "slug": "shack-tools",
+  "card_width": 900,
+  "placeholder": false,
+  "preframed_input": false,
+  "asis_input": true,
+  "font": "segoeuib.ttf",
+  "files": [
+    {
+      "png": "shot-01.png",
+      "png_bytes": 159755,
+      "png_colors": 256,
+      "width": 600,
+      "height": 1304,
+      "caption": "",
+      "source": "shack-tools-01-share-card.png",
+      "webp": "shot-01.webp",
+      "webp_bytes": 67978,
+      "webp_quality": 86
+    },
+    {
+      "png": "shot-02.png",
+      "png_bytes": 154683,
+      "png_colors": 256,
+      "width": 600,
+      "height": 1304,
+      "caption": "",
+      "source": "shack-tools-02-license.png",
+      "webp": "shot-02.webp",
+      "webp_bytes": 65848,
+      "webp_quality": 86
+    },
+    {
+      "png": "shot-03.png",
+      "png_bytes": 127336,
+      "png_colors": 256,
+      "width": 600,
+      "height": 1304,
+      "caption": "",
+      "source": "shack-tools-03-grid.png",
+      "webp": "shot-03.webp",
+      "webp_bytes": 45984,
+      "webp_quality": 86
+    },
+    {
+      "png": "shot-04.png",
+      "png_bytes": 132947,
+      "png_colors": 256,
+      "width": 600,
+      "height": 1304,
+      "caption": "",
+      "source": "shack-tools-04-antenna.png",
+      "webp": "shot-04.webp",
+      "webp_bytes": 50188,
+      "webp_quality": 86
+    },
+    {
+      "png": "shot-05.png",
+      "png_bytes": 137892,
+      "png_colors": 256,
+      "width": 600,
+      "height": 1304,
+      "caption": "",
+      "source": "shack-tools-05-bands.png",
+      "webp": "shot-05.webp",
+      "webp_bytes": 50090,
+      "webp_quality": 86
+    },
+    {
+      "png": "shot-06.png",
+      "png_bytes": 140870,
+      "png_colors": 256,
+      "width": 600,
+      "height": 1304,
+      "caption": "",
+      "source": "shack-tools-06-reference.png",
+      "webp": "shot-06.webp",
+      "webp_bytes": 54642,
+      "webp_quality": 86
+    }
+  ]
+}
