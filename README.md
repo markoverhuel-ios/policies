@@ -7,11 +7,11 @@ Overview, privacy policy and support pages for every Fresh Coast RF app (iOS and
 - Still served by GitHub Pages too: <https://markoverhuel-ios.github.io/policies/>
 - Contact on every page: `support@freshcoastrf.com`
 
-## Status (checked 2026-12-17)
+## Status (checked 2026-12-20)
 
 Live. Every app's code links its Privacy and Support pages here (`https://apps.freshcoastrf.com/<slug>/privacy` and
 `/support`). Listed on the home page: Spectrum Scout, FRN Dashboard, Fresh Coast Dashboard (Android name), HAMTrainer,
-GROL Trainer, Tower Roster. Unlisted (noindex) until release: Shack Tools, IM Check, Interop Guide, Path Check, Morse
+GROL Trainer, Tower Roster, Shack Tools: Ham Radio (live on both stores 2026-12-19). Unlisted (noindex) until release: IM Check, Interop Guide, Path Check, Morse
 Trainer. HAMDashboard was taken off the list and sitemap (being dropped); its pages are still here.
 
 Older app versions and App Store Connect may still point at the first apps' old GitHub Pages repos (ULS-Dashboard,
